@@ -1,0 +1,5 @@
+# Sidecar binaries are downloaded per-platform by scripts/fetch-binaries.{sh,ps1}.
+# Placeholder empty files are kept under VCS so `cargo check` passes during dev
+# before real binaries are fetched. The fetch script overwrites them.
+*
+!.gitignore
