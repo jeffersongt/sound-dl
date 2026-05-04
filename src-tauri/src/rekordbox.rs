@@ -113,7 +113,7 @@ pub fn generate_xml(coll: &RbCollection) -> AppResult<String> {
     let mut product = BytesStart::new("PRODUCT");
     product.push_attribute(("Name", "SoundDL"));
     product.push_attribute(("Version", "1.0.0"));
-    product.push_attribute(("Company", "Lunify"));
+    product.push_attribute(("Company", "SoundDL"));
     writer
         .write_event(Event::Empty(product))
         .map_err(|e| AppError::Xml(e.to_string()))?;

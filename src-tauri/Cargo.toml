@@ -2,7 +2,7 @@
 name = "sounddl"
 version = "1.0.0"
 description = "SoundDL — DJ tracklist downloader for Rekordbox"
-authors = ["Lunify"]
+authors = ["SoundDL"]
 edition = "2021"
 
 [lib]
