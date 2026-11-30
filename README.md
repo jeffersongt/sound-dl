@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="landing/public/og.png" alt="SoundDL — DJ tracklist downloader for Rekordbox" width="100%" />
+SoundDL — DJ tracklist downloader for Rekordbox
 
 <br />
 
